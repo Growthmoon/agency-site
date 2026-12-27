@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رزرو مشاوره | سادیار</title>
+<meta name="description" content="رزرو جلسه‌ی شناخت ۳۰ دقیقه‌ای رایگان برای ساخت پیج شخصی.">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><nav aria-label="منوی اصلی"><a class="logo" href="index.html">سادیار</a><div class="menu"><a href="index.html">خانه</a><a href="services.html">خدمات</a><a href="tools.html">ابزارهای رایگان</a><a href="portfolio.html">نمونه‌کار</a><a href="pricing.html">قیمت</a><a href="blog.html">منابع</a><a href="about.html">درباره‌ی ما</a></div><a class="btn btn-acc" href="contact.html">رزرو مشاوره</a></nav></div></header>
+<main><div class="wrap"><div class="phead"><div class="crumb"><a href="index.html">خانه</a> / تماس</div><span class="label">رزرو مشاوره</span><h1>بیا ۳۰ دقیقه حرف بزنیم</h1><p class="sub">بگو کجایی و چی می‌خوای. جلسه‌ی شناخت رایگانه و بدون تعهد.</p></div></div>
+<div class="wrap" style="max-width:720px">
+  <section class="s">
+    <div class="form">
+      <div><label for="n">اسمت</label><input type="text" id="n" dir="auto"></div>
+      <div><label for="p">تخصصت</label><input type="text" id="p" dir="auto" placeholder="مثلاً روانشناس بالینی"></div>
+      <div><label for="m">می‌خوای چی کمکت کنیم؟</label><textarea id="m" dir="auto"></textarea></div>
+      <button class="btn btn-acc" id="send-wa" type="button">ارسال در واتساپ</button>
+      <button class="btn btn-ghost" id="send-mail" type="button">ارسال با ایمیل</button>
+    </div>
+  </section>
+  <section class="s">
+    <h2>بعد از ارسال چی می‌شه؟</h2>
+    <ol class="steps">
+      <li><div><b>جواب می‌دیم</b>برای هماهنگی زمان جلسه.</div></li>
+      <li><div><b>جلسه‌ی ۳۰ دقیقه‌ای</b>تخصص، مخاطب و هدفت رو می‌شنویم.</div></li>
+      <li><div><b>پیشنهاد مشخص</b>بسته و قیمت متناسب با نیازت.</div></li>
+    </ol>
+  </section>
+</div></main>
+
+<footer class="foot"><div class="wrap">
+  <div class="fcols">
+    <div><b>سادیار</b>ساخت و رشد پیج شخصی برای متخصص‌ها:<br>ایده، تولید، انتشار و تحلیل در یک سیستم.</div>
+    <div><b>خدمات</b>
+      <a href="services.html">همه‌ی خدمات</a>
+      <a href="pricing.html">قیمت و بسته‌ها</a>
+      <a href="portfolio.html">نمونه‌کار</a>
+    </div>
+    <div><b>ابزارهای رایگان</b>
+      <a href="tool-reel-ideas.html">ایده‌ساز ریلز</a>
+      <a href="tools.html">همه‌ی ابزارها</a>
+    </div>
+    <div><b>منابع</b>
+      <a href="blog.html">مقاله‌ها</a>
+      <a href="about.html">درباره‌ی ما</a>
+      <a href="contact.html">تماس</a>
+      <a href="privacy.html">حریم خصوصی</a>
+    </div>
+  </div>
+  <div class="mission">ما می‌خوایم متخصص‌ها فقط جلوی دوربین بیان و بقیه‌ی کار ساخته‌ی یک سیستم منظم باشه. قول فالوور نمی‌دیم؛ قول تولید منظم و اندازه‌گیری شفاف می‌دیم.</div>
+</div></footer>
+<script>
+(function () {
+  var wa = "https://wa.me/[شماره]", mail = "[ایمیل]";
+  function msg() {
+    var n = document.getElementById("n").value.trim();
+    var p = document.getElementById("p").value.trim();
+    var m = document.getElementById("m").value.trim();
+    return "سلام، من " + n + " هستم. تخصص: " + p + ". " + m;
+  }
+  document.getElementById("send-wa").addEventListener("click", function () {
+    window.open(wa + "?text=" + encodeURIComponent(msg()), "_blank", "noopener");
+  });
+  document.getElementById("send-mail").addEventListener("click", function () {
+    window.location.href = "mailto:" + mail + "?subject=" + encodeURIComponent("رزرو مشاوره") + "&body=" + encodeURIComponent(msg());
+  });
+})();
+</script>
+</body>
+</html>
